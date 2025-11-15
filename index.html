@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Minimal & Pro Clean</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff;
+      --muted:#6b7280;
+      --accent:#0f172a; /* very dark blue-ish */
+      --primary:#0b5fff;
+      --glass: rgba(15,23,42,0.04);
+      --max-width:1100px;
+      --radius:12px;
+      --gap:24px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color:var(--accent);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);-webkit-font-smoothing:antialiased}
+    .container{max-width:var(--max-width);margin:0 auto;padding:48px 20px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:48px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#3aa1ff);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{padding:10px 14px;border-radius:10px;background:var(--primary);color:#fff;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:40px;align-items:center;margin-bottom:56px}
+    .intro h1{font-size:40px;margin:0 0 12px 0;line-height:1.02}
+    .intro p{margin:0 0 18px;color:var(--muted)}
+    .intro .tags{display:flex;gap:12px;flex-wrap:wrap}
+    .tag{background:var(--glass);padding:8px 12px;border-radius:10px;font-weight:600;color:var(--accent)}
+    .profile-card{background:#fff;border:1px solid rgba(15,23,42,0.06);padding:22px;border-radius:16px;box-shadow:0 6px 20px rgba(15,23,42,0.04)}
+    .profile-card img{width:100%;border-radius:10px;margin-bottom:12px}
+    .profile-card h3{margin:0 0 6px}
+    .profile-card p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Sections */
+    section{margin-bottom:56px}
+    .section-title{display:flex;justify-content:space-between;align-items:end;margin-bottom:18px}
+    .section-title h2{margin:0}
+    .skills{display:flex;gap:12px;flex-wrap:wrap}
+    .skill{padding:10px 14px;border-radius:999px;background:var(--glass);font-weight:600}
+
+    /* Projects grid */
+    .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#fff;border-radius:12px;padding:18px;border:1px solid rgba(15,23,42,0.04);box-shadow:0 6px 18px rgba(15,23,42,0.03)}
+    .card h3{margin:0 0 8px}
+    .card p{margin:0 0 12px;color:var(--muted);font-size:14px}
+    .card .meta{display:flex;justify-content:space-between;align-items:center}
+    .btn-ghost{padding:8px 12px;border-radius:10px;border:1px solid rgba(15,23,42,0.06);background:transparent;text-decoration:none;font-weight:700}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1fr 360px;gap:24px}
+    form{display:flex;flex-direction:column;gap:12px}
+    input,textarea{padding:12px;border-radius:10px;border:1px solid rgba(15,23,42,0.06);font-size:14px}
+    button[type=submit]{padding:12px;border-radius:10px;border:0;background:var(--primary);color:#fff;font-weight:700}
+
+    footer{padding:24px 0;color:var(--muted);text-align:center;font-size:14px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .projects-grid{grid-template-columns:repeat(2,1fr)}
+      .contact{grid-template-columns:1fr}
+    }
+    @media (max-width:600px){
+      header{flex-direction:column;align-items:flex-start;gap:16px}
+      .projects-grid{grid-template-columns:1fr}
+      .container{padding:28px 16px}
+      .intro h1{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">NB</div>
+        <div>
+          <div style="font-weight:700">NDZINGA BELLA S. A.</div>
+          <div style="font-size:12px;color:var(--muted)">Étudiant · Génie logiciel · IA</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">À propos</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#contact">Me contacter</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <h1>Bonjour — je suis <span style="color:var(--primary)">Stephane NDZINGA</span>, développeur & aspirant ingénieur IA.</h1>
+          <p>J'aide à concevoir des applications robustes et des expériences numériques claires. Mon travail se concentre sur le backend Node.js, le mobile/Flutter et l'intégration d'éléments d'IA.</p>
+          <div class="tags">
+            <div class="tag">Node.js</div>
+            <div class="tag">Flutter</div>
+            <div class="tag">Python · IA</div>
+            <div class="tag">UML</div>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <img src="profil.jpg" alt="Profil">
+          <h3>Stephane NDZINGA</h3>
+          <p>3ᵉ année - Génie logiciel — Institut Universitaire de Technologie</p>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="section-title">
+          <h2>À propos</h2>
+          <div style="color:var(--muted);font-size:14px">Curieux, orienté résultat, créatif</div>
+        </div>
+        <p style="color:var(--muted);max-width:760px;">Je réalise des projets allant du développement web et mobile à des prototypes intégrant des briques d'IA. J'aime les solutions propres, testables et évolutives et j'apprécie travailler en équipe pour transformer une idée en produit.</p>
+      </section>
+
+      <section>
+        <div class="section-title">
+          <h2>Compétences</h2>
+          <div style="color:var(--muted);font-size:14px">Tech stack & outils</div>
+        </div>
+        <div class="skills">
+          <div class="skill">JavaScript / Node.js</div>
+          <div class="skill">Flutter (Dart)</div>
+          <div class="skill">Python (IA)</div>
+          <div class="skill">UML</div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-title">
+          <h2>Projets</h2>
+          <div style="color:var(--muted);font-size:14px">Sélection</div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card">
+            <h3>Auto Ecole Nico</h3>
+            <p>Ici, il etait question de mettres sur pieds le site vitrine de l'auto ecole NICO. Projet qui m'a été donné en entreprise. </p>
+            <div class="meta">
+              <small style="color:var(--muted)">HTML · CSS · JAVASCRIPT</small>
+              <a href="#" class="btn-ghost" onclick="openProject(event,1)">Voir</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>StephoulHIDE</h3>
+            <p>Solution pour une confidentiallité minimale des données. Logiciel de bureau utilisant un simple cryptage afine afin de protéger les données confidentielles sur notre machine</p>
+            <div class="meta">
+              <small style="color:var(--muted)">PYTHON</small>
+              <a href="#" class="btn-ghost" onclick="openProject(event,2)">Voir</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Gestion Candidatures — Projet de soutenance</h3>
+            <p>Solution mobile & web pour la gestion intelligente des candidatures et mise en relation recruteurs/demandeurs.</p>
+            <div class="meta">
+              <small style="color:var(--muted)">Flutter · Node.js</small>
+              <a href="#" class="btn-ghost" onclick="openProject(event,3)">Voir</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-title">
+          <h2>Contact</h2>
+          <div style="color:var(--muted);font-size:14px">Discutons de ton projet</div>
+        </div>
+
+        <div class="contact">
+          <form action="mailto:allanndzinga@gmail.com" method="post" enctype="text/plain">
+            <input type="text" id="name" placeholder="Ton nom" required>
+            <input type="email" id="email" placeholder="Ton email" required>
+            <input type="text" id="subject" placeholder="Objet" required>
+            <textarea id="message" rows="6" placeholder="Ton message" required></textarea>
+            <button type="submit">Envoyer</button>
+          </form>
+
+          <aside class="profile-card">
+            <h3>Infos</h3>
+            <p style="color:var(--muted);font-size:14px">Disponible pour stages, collaborations & projets freelance. Basé au Cameroun.</p>
+            <div style="margin-top:12px;font-size:14px">Télécharger le CV — <a href="CV_de_StephaneNDZINGA.pdf">PDF</a></div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Stephane NDZINGA — Portfolio
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function openProject(e,id){
+      e.preventDefault();
+      const projects = {
+        1:{title:'Auto Ecole NICO',desc:'Site vitrine pour auto ecole NICO.'},
+        2:{title:'StephoulHIDE',desc:'Logiciel pour un cryptage affine minimal des données.'},
+        3:{title:'Gestion Candidatures',desc:'Solution mobile & web pour gestion intelligente des candidatures.'}
+      };
+      const p = projects[id];
+      alert(p.title + "\n\n" + p.desc + "\n\n(Le code n'est pas disponible sur GitHub))");
+    }
+
+    function submitForm(e){
+      e.preventDefault();
+      // Ici tu peux brancher Firebase / API
+      const name = document.getElementById('name').value;
+      alert('Merci ' + name + '! Ton message a été reçu (exemple local).');
+      e.target.reset();
+    }
+  </script>
+
+  <!--
+    -------------------------
+    PROTOTYPE FIGMA (INSTRUCTIONS)
+    -------------------------
+
+    1) FRAME SIZES
+      - Desktop main frame: 1440 x 1024 (base)
+      - Tablet frame: 1024 x 768
+      - Mobile frame: 375 x 812
+
+    2) GRID & LAYOUT
+      - Desktop: 12-column grid, 24px gutter, margins 96px left/right in main frame (or centered with max width 1100px).
+      - Baseline: 8px system. Use multiples of 8 for spacing.
+
+    3) TYPOGRAPHY
+      - Font: Inter (weights: 300,400,600,700,800)
+      - H1: 40px / 44px line-height / weight 700
+      - H2: 22px / 28px / weight 700
+      - Body: 16px / 24px / weight 400
+      - Muted: 14px / color #6b7280
+
+    4) COLOR PALETTE (variables CSS mapping)
+      - Background: #FFFFFF
+      - Accent / Text: #0f172a
+      - Primary: #0b5fff
+      - Muted: #6b7280
+      - Glass: rgba(15,23,42,0.04)
+
+    5) COMPONENTS TO CREATE IN FIGMA
+      - Header (logo + nav + CTA)
+      - Hero (left text block + right profile card)
+      - Tags component (pill)
+      - Project Card (image placeholder, title, desc, meta, button)
+      - Contact form inputs and button
+      - Footer
+
+    6) VARIANTS & AUTOLAYOUT
+      - Use Auto Layout for header items and project cards for easy responsive adjustments.
+      - Create a "Card" component with variants: default / featured.
+      - Create a button component: primary / ghost / link.
+
+    7) INTERACTIONS (Prototype)
+      - Nav links: Scroll to sections (On click -> Scroll to Y).
+      - Project card "Voir": Open overlay modal (On click -> Overlay center) with project images and longer description.
+      - CTA "Me contacter" -> Scroll to contact form.
+      - Mobile menu: create an overlay menu that slides down.
+
+    8) ASSETS / IMAGES
+      - Use 16:9 images for project thumbnails.
+      - Use a neutral professional headshot for the profile card (or a placeholder from Unsplash).
+
+    9) EXPORTS
+      - Export logo as PNG / SVG
+      - Export project thumbnails as JPG optimized
+
+    10) NOTES POUR DÉVELOPPEMENT
+      - Respect CSS variables and create a tokens page in Figma with colors, spacing, radii, and type styles.
+      - Provide both desktop and mobile artboards for handoff.
+
+    -------------------------
+    USAGE
+    -------------------------
+    - Tu peux copier ce fichier HTML pour démarrer le site localement. Le prototype Figma est décrit ci-dessus pour que tu le reproduises rapidement dans Figma : crée les frames, définis la grille et crée les composants indiqués.
+    - Si tu veux, je peux aussi générer pour toi un ZIP prêt à déployer (HTML/CSS/JS) ou un fichier JSON d'export Figma (guidé) — dis-moi ce que tu préfères.
+  -->
+</body>
+</html>
